@@ -34,5 +34,7 @@
  * For more details, see https://docs.gradle.org/8.0.1/userguide/java_library_plugin.html#sec:java_library_configurations_graph
  */
 dependencies {
+    // Nur zum Kompilieren: NEI-Anbindung (compat/NEIBetterTradingConfig), zur Laufzeit optional
+    compileOnly("com.github.GTNewHorizons:NotEnoughItems:2.8.160-GTNH:dev") { transitive = false }
     //runtimeOnlyNonPublishable("com.github.GTNewHorizons:NotEnoughItems:2.7.69-GTNH:dev")
 }

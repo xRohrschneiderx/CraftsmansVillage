@@ -26,7 +26,8 @@ import cpw.mods.fml.common.registry.GameRegistry;
 public class BetterTrading {
 
     public static final String MODID = "bettertrading";
-    public static final String NAME = "Craftsman's Village";
+    /** Ohne Apostroph und Leerzeichen, damit die NEI-Suche @CraftsmansVillage funktioniert. */
+    public static final String NAME = "CraftsmansVillage";
     public static final Logger LOG = LogManager.getLogger(MODID);
     /** Fruehere Mod-ID (bis Version 1.0.0 als "Better Trading GTNH"). */
     private static final String LEGACY_MODID = "bettertradinggtnh";
