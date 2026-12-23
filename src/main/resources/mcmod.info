@@ -1,0 +1,21 @@
+{
+	"modListVersion": 2,
+	"modList": [{
+		"modid": "${modId}",
+		"name": "${modName}",
+		"description": "Trade with all villagers nearby from one marketplace. Optimised for GT New Horizons.",
+		"version": "${modVersion}",
+		"mcversion": "${minecraftVersion}",
+		"url": "https://github.com/xRohrschneiderx/CraftsmansVillage",
+		"updateUrl": "",
+		"authorList": ["xRohrschneiderx", "DragScorpion"],
+		"credits": "Ideas and consulting: DragScorpion. Inspired by Ender IO (CrazyPants, tterrag) and Extra Utilities (RWTema). Full list in the LICENSE file.",
+		"logoFile": "",
+		"screenshots": [],
+		"parent": "",
+		"requiredMods": [],
+		"dependencies": [],
+		"dependants": [],
+		"useDependencyInformation": false
+	}]
+}

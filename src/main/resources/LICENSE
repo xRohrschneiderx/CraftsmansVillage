@@ -1,0 +1,97 @@
+Craftsman's Village License
+(MIT License with an attribution requirement)
+
+Copyright (c) 2026 xRohrschneiderx
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software, its graphics and associated documentation files (the
+"Software"), to deal in the Software without restriction, including without
+limitation the rights to use, copy, modify, merge, publish, distribute,
+sublicense, and/or sell copies of the Software, and to permit persons to whom
+the Software is furnished to do so, subject to the following conditions:
+
+1. The above copyright notice and this permission notice shall be included in
+   all copies or substantial portions of the Software.
+
+2. Anyone who publishes or distributes the Software, a modified version of it,
+   or substantial portions of its code or graphics must clearly refer to the
+   original mod "Craftsman's Village" by xRohrschneiderx and DragScorpion as
+   the source, with a link to the original project page where possible. This
+   applies equally when only the graphics are used.
+
+   Original project page: https://github.com/xRohrschneiderx/CraftsmansVillage
+
+There are no further restrictions.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+===============================================================================
+Acknowledgements
+===============================================================================
+
+Ideas and consulting: DragScorpion
+
+The following mods inspired this mod or are supported by it. None of their code
+or graphics are included in this mod; if installed, their items and textures
+are loaded from the respective mod at runtime. All rights to these mods remain
+with their authors, who are not affiliated with and do not endorse this mod.
+Authors are listed as stated in the respective mod files.
+
+Inspiration for catching and releasing traders:
+- Ender IO (Soul Vial): CrazyPants, tterrag
+- Extra Utilities (Golden Lasso): RWTema
+
+Lanterns and recipes:
+- Et Futurum Requiem: ganymedes01, Roadhog360, embeddedt, jss2a98aj, makamys,
+  KryptonCaptain
+- GregTech / GregTech 5 Unofficial: Gregorius Techneticies, Blood Asp,
+  GTNH Team
+
+Traders and goods displayed on the large market stall:
+- Forestry: SirSengir
+- SG Craft: Greg Ewing
+- Thaumcraft: Azanor
+- Railcraft: CovertJaguar
+- Steve's Carts 2: Vswe
+- Forbidden Magic: SpitefulFox
+- Witchery: Emoniph
+- OpenBlocks: Mikee, NeverCast, boq, Lyqyd
+- Tinkers' Construct: mDiyo, fuj1n, ProgWML6, Sunstrike, Pillbox, boni
+- Amun-Ra: Pra
+- Galacticraft: micdoodle8, radfast, fishtaco, SinTh0r4s, GTNH Team
+- Pam's HarvestCraft: Pamela Collins
+- Mr. Food: xRohrschneiderx
+
+===============================================================================
+Third-party license: project template / build setup
+(GTNewHorizons ExampleMod1.7.10,
+https://github.com/GTNewHorizons/ExampleMod1.7.10)
+===============================================================================
+
+MIT License
+
+Copyright (c) 2021 Johann Bernhardt
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
